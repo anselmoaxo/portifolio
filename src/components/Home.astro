@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Hero from './Hero.astro';
-import { contact, courses, experience, immersions, stack } from '../data/profile';
+import { contact, courses, erps, experience, featuredCase, immersions, method, modules, services, stack } from '../data/profile';
 import { useTranslations, withBase, type Lang } from '../i18n/ui';
 
 interface Props { lang: Lang }
@@ -38,6 +38,107 @@ const h2 = 'heading text-[clamp(2.4rem,5vw,3.75rem)] text-ink';
   <div class="mt-10 grid gap-8 text-lg leading-relaxed text-muted md:grid-cols-2 md:gap-12 [&_strong]:font-semibold [&_strong]:text-ink">
     <p set:html={t('about.p1')} />
     <p set:html={t('about.p2')} />
+  </div>
+
+  <!-- Áreas de negócio e sistemas -->
+  <div class="mt-16 grid gap-10 lg:grid-cols-[1fr_20rem] lg:gap-16">
+    <div>
+      <h3 class="font-semibold text-ink">{t('modules.title')}</h3>
+      <ul class="mt-5 grid gap-3 sm:grid-cols-2">
+        {modules.map((m) => (
+          <li class="rounded-xl border border-line bg-surface px-5 py-4">
+            <p class="heading text-xl text-ink">{m.name[lang]}</p>
+            <p class="mt-1 text-sm text-muted">{m.items[lang]}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-semibold text-ink">{t('erps.title')}</h3>
+      <ul class="mt-5 divide-y divide-line border-y border-line">
+        {erps.map((e) => (
+          <li class="py-4">
+            <p class="font-semibold text-ink">{e.name}</p>
+            <p class="text-sm text-muted">{e.detail[lang]}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Serviços -->
+<section id="servicos" class="border-y border-line bg-surface" aria-labelledby="servicos-titulo">
+  <div class:list={[wrap, sectionY]}>
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <h2 id="servicos-titulo" class={h2}>{t('services.title')}</h2>
+      <p class="max-w-md text-muted">{t('services.intro')}</p>
+    </div>
+    <ul class="mt-12 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+      {services.map((sv) => (
+        <li class="bg-surface p-6 sm:p-8">
+          <span class="grid size-11 place-items-center rounded-xl bg-accent-soft text-accent" aria-hidden="true">
+            <svg viewBox="0 0 24 24" class="size-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d={sv.icon} /></svg>
+          </span>
+          <h3 class="heading mt-5 text-2xl text-ink">{sv.title[lang]}</h3>
+          <p class="mt-3 leading-relaxed text-muted">{sv.desc[lang]}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<!-- Método -->
+<section id="metodo" class:list={[wrap, sectionY]} aria-labelledby="metodo-titulo">
+  <div class="flex flex-wrap items-end justify-between gap-4">
+    <h2 id="metodo-titulo" class={h2}>{t('method.title')}</h2>
+    <p class="max-w-md text-muted">{t('method.intro')}</p>
+  </div>
+  <ol class="mt-12 grid gap-6 md:grid-cols-5 md:gap-4">
+    {method.map((step, i) => (
+      <li class="relative">
+        <div class="flex items-center gap-3">
+          <span class="grid size-10 shrink-0 place-items-center rounded-full bg-accent font-semibold text-accent-ink tabular-nums">{String(i + 1).padStart(2, '0')}</span>
+          {i < method.length - 1 && <span class="hidden h-0.5 flex-1 bg-accent/40 md:block" aria-hidden="true"></span>}
+        </div>
+        <h3 class="heading mt-4 text-xl text-ink">{step.title[lang]}</h3>
+        <p class="mt-2 text-[0.95rem] leading-relaxed text-muted">{step.desc[lang]}</p>
+      </li>
+    ))}
+  </ol>
+</section>
+
+<!-- Caso em destaque -->
+<section id="caso" class="bg-accent text-accent-ink" aria-labelledby="caso-titulo">
+  <div class:list={[wrap, sectionY]}>
+    <p class="text-sm font-semibold tracking-wide uppercase opacity-80">{t('case.label')}</p>
+    <h2 id="caso-titulo" class="heading mt-3 max-w-3xl text-[clamp(2.2rem,4.6vw,3.5rem)]">{featuredCase.title[lang]}</h2>
+
+    <div class="mt-12 grid gap-10 lg:grid-cols-3 lg:gap-12">
+      <div>
+        <h3 class="font-semibold">{t('case.context')}</h3>
+        <p class="mt-3 leading-relaxed opacity-90">{featuredCase.context[lang]}</p>
+      </div>
+      <div>
+        <h3 class="font-semibold">{t('case.did')}</h3>
+        <ul class="mt-3 space-y-2">
+          {featuredCase.did.map((d) => <li class="border-l-2 border-current/40 pl-3 leading-snug opacity-90">{d[lang]}</li>)}
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-semibold">{t('case.result')}</h3>
+        <p class="mt-3 leading-relaxed opacity-90">{featuredCase.result[lang]}</p>
+        <dl class="mt-8 grid grid-cols-2 gap-6">
+          {featuredCase.facts.map((f) => (
+            <div>
+              <dt class="sr-only">{f.label[lang]}</dt>
+              <dd class="display text-[3.5rem]">{f.value}</dd>
+              <dd class="mt-1 text-sm opacity-85">{f.label[lang]}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    </div>
   </div>
 </section>
 
