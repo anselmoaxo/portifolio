@@ -1,107 +1,353 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 5 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 2
+/Kids [ 3 0 R 10 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Annots [ 4 0 R ]
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (mailto:anselmo.cstecnologia@gmail.com)
->> /Border [ 0 0 0 ] /Rect [ 299.2281 740.2101 440.4579 751.3701 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (mailto\072anselmotech2025\100gmail\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 299.2281 740.2101 440.4579 751.3701 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 5 0 obj
 <<
-/BaseFont /ZapfDingbats /Name /F3 /Subtype /Type1 /Type /Font
+/Length 7065
 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 57.02362 770.3701 cm
+q
+.12549 .223529 .321569 rg
+BT 1 0 0 1 0 3 Tm /F2 20 Tf 23 TL 83.92417 0 Td (ANSELMO XAVIER DE OLIVEIRA) Tj T* -83.92417 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 754.3701 cm
+q
+.192157 .352941 .490196 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL 75.23467 0 Td (Analista de ERP | Engenharia de Dados | Analytics Engineering) Tj T* -75.23467 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 725.3701 cm
+q
+BT 1 0 0 1 0 16.7 Tm 97.79407 0 Td 13 TL /F1 9.3 Tf .12549 .223529 .321569 rg (Guarulhos, SP | \(11\) 91579-6142 | ) Tj .192157 .352941 .490196 rg (anselmotech2025@gmail.com) Tj .12549 .223529 .321569 rg  T* 86.1273 0 Td .192157 .352941 .490196 rg (LinkedIn | GitHub | Portf\363lio) Tj T* -183.9214 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 698.3701 cm
+q
+.12549 .223529 .321569 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (RESUMO PROFISSIONAL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 611.3701 cm
+q
+.152941 .203922 .286275 rg
+BT 1 0 0 1 0 71.1 Tm /F1 9.9 Tf 13.5 TL 2.10511 Tw (Profissional de Tecnologia com mais de 15 anos de experi\352ncia em desenvolvimento e sustenta\347\343o de) Tj T* 0 Tw 4.016862 Tw (sistemas, bancos de dados relacionais e solu\347\365es ERP. Atualmente, direciono minha carreira para) Tj T* 0 Tw 2.821437 Tw (Engenharia de Dados e Analytics Engineering, aplicando essa experi\352ncia na constru\347\343o de pipelines) Tj T* 0 Tw .997557 Tw (ETL/ELT com Python, Apache Airflow e dbt. Tamb\351m desenvolvo automa\347\365es e integra\347\365es de processos) Tj T* 0 Tw 2.500403 Tw (com n8n e amplio meus conhecimentos em Intelig\352ncia Artificial e LangChain, com foco em efici\352ncia) Tj T* 0 Tw (operacional e apoio \340 tomada de decis\365es.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 586.3701 cm
+q
+.12549 .223529 .321569 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (HABILIDADES T\311CNICAS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 566.8701 cm
+BT /F1 6 Tf 7.2 TL ET
+0 0 0 rg
+BT 1 0 0 1 -6 7.5 Tm /F3 6 Tf 7.2 TL (l) Tj /F1 6 Tf 7.2 TL T* ET
+Q
+q
+1 0 0 1 65.02362 566.8701 cm
+q
+BT 1 0 0 1 0 3.6 Tm 13.5 TL /F2 9.9 Tf .152941 .203922 .286275 rg (Linguagens:) Tj /F1 9.9 Tf ( SQL \(Avan\347ado\), Python \(Intermedi\341rio\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 533.8701 cm
+BT /F1 6 Tf 7.2 TL ET
+0 0 0 rg
+BT 1 0 0 1 -6 21 Tm /F3 6 Tf 7.2 TL (l) Tj /F1 6 Tf 7.2 TL T* ET
+Q
+q
+1 0 0 1 65.02362 533.8701 cm
+q
+BT 1 0 0 1 0 17.1 Tm 2.869855 Tw 13.5 TL /F2 9.9 Tf .152941 .203922 .286275 rg (Automa\347\343o, IA & Agentes \(Em estudo/desenvolvimento\):) Tj /F1 9.9 Tf ( n8n \(Integra\347\365es e Fluxos Inteligentes\),) Tj T* 0 Tw (LangChain, Integra\347\343o de LLMs via API e Orquestra\347\343o de Sistemas Aut\364nomos.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 500.8701 cm
+BT /F1 6 Tf 7.2 TL ET
+0 0 0 rg
+BT 1 0 0 1 -6 21 Tm /F3 6 Tf 7.2 TL (l) Tj /F1 6 Tf 7.2 TL T* ET
+Q
+q
+1 0 0 1 65.02362 500.8701 cm
+q
+BT 1 0 0 1 0 17.1 Tm -0.043029 Tw 13.5 TL /F2 9.9 Tf .152941 .203922 .286275 rg (Sistemas e Neg\363cios:) Tj /F1 9.9 Tf ( Desenvolvimento e sustenta\347\343o de ERP, Faturamento \(NF-e\), Controle de Estoque,) Tj T* 0 Tw (Gest\343o Financeira.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 467.8701 cm
+BT /F1 6 Tf 7.2 TL ET
+0 0 0 rg
+BT 1 0 0 1 -6 21 Tm /F3 6 Tf 7.2 TL (l) Tj /F1 6 Tf 7.2 TL T* ET
+Q
+q
+1 0 0 1 65.02362 467.8701 cm
+q
+BT 1 0 0 1 0 17.1 Tm 1.493755 Tw 13.5 TL /F2 9.9 Tf .152941 .203922 .286275 rg (Orquestra\347\343o & ETL:) Tj /F1 9.9 Tf ( Apache Airflow, dbt \(Camadas Bronze/Silver/Gold\), PySpark, Databricks, Airbyte,) Tj T* 0 Tw (Apache HOP, Astro CLI.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 448.3701 cm
+BT /F1 6 Tf 7.2 TL ET
+0 0 0 rg
+BT 1 0 0 1 -6 7.5 Tm /F3 6 Tf 7.2 TL (l) Tj /F1 6 Tf 7.2 TL T* ET
+Q
+q
+1 0 0 1 65.02362 448.3701 cm
+q
+BT 1 0 0 1 0 3.6 Tm 13.5 TL /F2 9.9 Tf .152941 .203922 .286275 rg (Bancos de Dados:) Tj /F1 9.9 Tf ( PostgreSQL, Snowflake, BigQuery, MongoDB, DuckDB.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 415.3701 cm
+BT /F1 6 Tf 7.2 TL ET
+0 0 0 rg
+BT 1 0 0 1 -6 21 Tm /F3 6 Tf 7.2 TL (l) Tj /F1 6 Tf 7.2 TL T* ET
+Q
+q
+1 0 0 1 65.02362 415.3701 cm
+q
+BT 1 0 0 1 0 17.1 Tm .925521 Tw 13.5 TL /F2 9.9 Tf .152941 .203922 .286275 rg (Cloud Computing:) Tj /F1 9.9 Tf ( AWS \(EC2, S3, RDS, Glue, LakeFormation, Lambda - conhecimentos b\341sicos\), GCP) Tj T* 0 Tw (\(b\341sico\), Azure \(b\341sico\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 395.8701 cm
+BT /F1 6 Tf 7.2 TL ET
+0 0 0 rg
+BT 1 0 0 1 -6 7.5 Tm /F3 6 Tf 7.2 TL (l) Tj /F1 6 Tf 7.2 TL T* ET
+Q
+q
+1 0 0 1 65.02362 395.8701 cm
+q
+BT 1 0 0 1 0 3.6 Tm 13.5 TL /F2 9.9 Tf .152941 .203922 .286275 rg (Visualiza\347\343o & Infraestrutura:) Tj /F1 9.9 Tf ( Power BI, Looker Studio, Docker, Git/GitHub, Linux, Apache Tomcat, WSL.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 370.8701 cm
+q
+.12549 .223529 .321569 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (EXPERI\312NCIA PROFISSIONAL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 351.3701 cm
+q
+BT 1 0 0 1 0 3.6 Tm 13.5 TL /F2 9.9 Tf .12549 .223529 .321569 rg (CSTecnologia - Analista de Desenvolvimento / Especialista ERP  ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (  2010 - Atual) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 320.3701 cm
+BT /F1 6 Tf 7.2 TL ET
+0 0 0 rg
+BT 1 0 0 1 -6 21 Tm /F3 6 Tf 7.2 TL (l) Tj /F1 6 Tf 7.2 TL T* ET
+Q
+q
+1 0 0 1 65.02362 320.3701 cm
+q
+.152941 .203922 .286275 rg
+BT 1 0 0 1 0 17.1 Tm /F1 9.9 Tf 13.5 TL 1.257896 Tw (Desenvolvimento e sustenta\347\343o de sistemas ERP de ponta a ponta, cobrindo regras de neg\363cio cr\355ticas) Tj T* 0 Tw (como faturamento \(NF-e\), controle de estoque e gest\343o financeira.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 287.3701 cm
+BT /F1 6 Tf 7.2 TL ET
+0 0 0 rg
+BT 1 0 0 1 -6 21 Tm /F3 6 Tf 7.2 TL (l) Tj /F1 6 Tf 7.2 TL T* ET
+Q
+q
+1 0 0 1 65.02362 287.3701 cm
+q
+.152941 .203922 .286275 rg
+BT 1 0 0 1 0 17.1 Tm /F1 9.9 Tf 13.5 TL 2.452359 Tw (Respons\341vel pela modelagem, implanta\347\343o e otimiza\347\343o de bases de dados relacionais PostgreSQL,) Tj T* 0 Tw (garantindo a performance, indexa\347\343o e tuning de consultas complexas em SQL.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 254.3701 cm
+BT /F1 6 Tf 7.2 TL ET
+0 0 0 rg
+BT 1 0 0 1 -6 21 Tm /F3 6 Tf 7.2 TL (l) Tj /F1 6 Tf 7.2 TL T* ET
+Q
+q
+1 0 0 1 65.02362 254.3701 cm
+q
+.152941 .203922 .286275 rg
+BT 1 0 0 1 0 17.1 Tm /F1 9.9 Tf 13.5 TL 2.539611 Tw (Extra\347\343o, tratamento e consolida\347\343o de dados para a cria\347\343o de relat\363rios gerenciais e dashboards,) Tj T* 0 Tw (apoiando a diretoria em tomadas de decis\365es operacionais.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 221.3701 cm
+BT /F1 6 Tf 7.2 TL ET
+0 0 0 rg
+BT 1 0 0 1 -6 21 Tm /F3 6 Tf 7.2 TL (l) Tj /F1 6 Tf 7.2 TL T* ET
+Q
+q
+1 0 0 1 65.02362 221.3701 cm
+q
+.152941 .203922 .286275 rg
+BT 1 0 0 1 0 17.1 Tm /F1 9.9 Tf 13.5 TL .893165 Tw (Administra\347\343o e configura\347\343o de ambientes de servidores on-premise \(Linux e Windows\) e servidores de) Tj T* 0 Tw (aplica\347\343o Apache Tomcat.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 201.8701 cm
+BT /F1 6 Tf 7.2 TL ET
+0 0 0 rg
+BT 1 0 0 1 -6 7.5 Tm /F3 6 Tf 7.2 TL (l) Tj /F1 6 Tf 7.2 TL T* ET
+Q
+q
+1 0 0 1 65.02362 201.8701 cm
+q
+.152941 .203922 .286275 rg
+BT 1 0 0 1 0 3.6 Tm /F1 9.9 Tf 13.5 TL (Treinamento de usu\341rios e suporte t\351cnico di\341rio.) Tj T* ET
+Q
+Q
+ 
+
+endstream
 endobj
 6 0 obj
 <<
-/Annots [ 4 0 R ] /Contents 11 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
 >>
 endobj
 7 0 obj
 <<
-/Contents 12 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/PageMode /UseNone /Pages 10 0 R /Type /Catalog
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 9 0 obj
 <<
-/Author (Anselmo Xavier de Oliveira) /CreationDate (D:20260712202719-05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20260712202719-05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Curr\355culo Anselmo Xavier de Oliveira) /Trapped /False
+/BaseFont /ZapfDingbats
+/Name /F3
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 10 0 obj
 <<
-/Count 2 /Kids [ 6 0 R 7 0 R ] /Type /Pages
+/Contents 11 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 11 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2470
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1310
 >>
 stream
-Gau`Thc&9#&q8/6d8*ulPn=qVP,s!k@gm@B!sEt7IIPE&NQiHkN-@aC,^"V7F\BT6]QVk7WM1fFO_1K*l*#RmE:J]`J!1l1C]UFM%%%9X'sN6FJAhpDMg'ZbA'N.=Ea6p$4bt<6nKXCZ5()`O0,VXcGb-"%q!!,V#\,RSGBbCf9(?>PUBD)iQR$f>SNlb;fGh%#h_.mkNNVE-fuIn'A+Y%-\V9V]>gK:>-e$htHW^1^(B8uMmLI20$%MYW$jI`20qsO:*'tW!E!ESjip\Wm`bI@Ba=)!iIh6K`.\949E(C.+DK"H_0MuVZm^\J1ZZD^QMbe'C[mDF-hFf/JO_VSC8,(B&gqsM'pZR-=TbA$p3-(a<i&4*19!Lcqm.b[ZKD\"'ZK.n,m^;H"S1_,60t)H?0rc]e$/*,3B,0FDqL]hj<b/aa&mL/[ktJ9,s3Eah134)!2qnj/+C,CCHlr/Ar1?QL8bF4SWBsRNZM78QiKkL#MUg,crClLYE`ls"aPPf&2iNOl^lTL:#tWsegWBA;[+q/*l\k"T5/"ZKc(<nl6p>*$q9>0ff8i'*5DPpK"b-Oa0o+9rLuYuHiB%b_cXC]V[eg3@)l$K_>,fmZaY"B6FoZdg,fnDD`6X^O^5B*51t!],?7!*RjS7(/or,2eR1!#.&7A/,=VZ>K%jLrE26M5=W(V.9Nls`l?=C)%-mIhf?[#a$[?S&h%jNj$&2lq-Vs:@b:CI>6afQO"'d_0sXQW#$NM+f?Ef$@l#rb=E_dUFlmtg_.+VO66Q2#cf.J>i8+8@1H$!/S4dTXAc$q4>u[P2:ik-0seOl71d"2]oT-jU_"MqR?*[]":so<#OSWXkj6:[SgN1oj;7+f+b5E+$NR4-[chC=g8E6Kc"X)Z^ROZ8V)_"N9L,EGN1]NPKZAY$W=q"DXn)"J4XZ;4"#aFK9c<D8i\)cDPo7-J."AO%^]u'#/"fF2laVI*X*FJrX("7+32C$_DQa&G.fZZ"BHuo8Q5U#i,Zq='?3"U3p0P`VFkY#r#\uP1+jsSP<bGo?mAE%Z@10f_B2B*mKb]&;JK7_9aIQONrh*Y=Y4$[A=8k,fBjPNPt:%k[g%'h/f/Br'1etHP#Q)"lBVX`cFhH>;p!ME.k3Blal0@0D=:-/BtUEbWj?+3K,#i,-+'q>/'Gaer7qs@SACP["&05&ml\IU[PrkKcYRe%CQ9'B%Eo@YS^%f70EW/nh7"aeFHh&'n)I0i&;LT.@s\lf`[kc(1jLAG@Kq0r>tp$gX^]=3kg-&XSds)gGj%m3c`\l_3WPnNbDnSD"c8n,C0.1'MlA"J!L@WB@4AKjFA%6i<,otI?_4PmMjX1!cW\P'A%4/^5Lt1f6Q6<7DP0j;^$atDP%<-+-fGIp%@9q(T$*`\n1?qi^AmCNO:6pc:#(a()go@+o2gsX&$<g$55%ga<N[]1A#EDC'-H2&]6r^O'^n)HOTa0KJM:L;E$?).5)nH@nrH7_O8g:]/ZA)lqs/!9:_o%(n>(No$GGRU>U5b-4a5Hi!FVbMHt\"j$-cna!4!J@6C##6dXa]Sbb8/VN'M6d`pIR*j!Mi4^?cU>HEh"e:ZS6dSHp&5@>pb-J+k^@D;EnUK2/YIYN_5PDAb9A+[ioQg+%j%%SF,jr-V-`[(mQp&[;tB=^bk9&uJI^gt1*]YDZ>oo)&`W8EBbo6DE11CPL1f0+otD/rrR.Ssb[MILFGZ;Ve#;1c7iM'KpQ*8bk_HeI.+T_G5MV%M("GQ^Nc*5$9*eOK$X[f0E5Ch;]%:&p`_Q/NFC8rE:gmJf`p31D*2>!Lrs3L1$c.uA><i4j^*JPYSq(mdcnIbcmt$_8ZXkeib_lkk^Pm0rfO$L5_T2j;uF<mojT(^lpBl\;\;GtErT38GFt>:o:M[-'?ZanQP`l:+U2;lu^t:-JC9^%_[lQanB-g=RW&n%!?URb@b%T1(k4XZ`urk'00KN5I,%**N5&cO23,W2mn#LBF_EWTD(r8fbL:,.>W8C0PdG@^#qDYd*BI-C>]Y%BI0"<RRnH6sW_7[e7(h>5_&6jUIuojff3P<B0W@6%Ftq'umpk@?CdfdJQjPYRqb.>c7A%(3q!4^<(VT:]\.hGpi$RRd[a$#6mJrPi$%kbmb_";3/^>b_f:5nq'b>._^(:(8\n77fm@3;e?32+U<V:Fk)!EO$ABCec>M_aP<1k^B0gS+,A*_E:UDB&GH5*/,6GhP2^R1dk5Vt?Slai&eZG$Di%!L%"3d,%sj<L1^g=\HWWAehe?t+]0e)CK6U*?:&#'4lEOh^)R;H2+o!caP/jr$T#]]T616,[h4HCb$tGo`6/>20\Q#lhel9kqjLX,\hQ`N5p#(C1X>#\jeV4d<:,YT&dScK6Pn82Y(NQi0XRMmhG%]%RX2h&$`,nV4A(YeS)qT@P"NT!?PTkJ,kq.k0FAY+3._;uu1D$TVguV"p!lG\2GS>em0Pgu+]BXulrs)f*q9A~>endstream
+Gau`R9lo;R&A@7.oT<rEN[=K'kJe'GMCl+Fm*&_EBT*#HfG9V:b[c5%[_t[02H*%!Cf+/`Z/tDOpKk=tJ;YLYs(;MNk7k(:#nRI.,7r2k+<<b<?9DSVbt:3B>fm*T@G#X'kRr7R+$5/P?3Cb7bbt6\..Moqo\op>P$Jh-Bn7/c2M5r-G:(f/T5cne+MNJt3(a#A%l)9hPOUKCSMA8V_t!*a'%4N<rPP;=a3R834F`-"Z]W%6#p$V1L21/L#PBMG9%L6!hYKub;n`dKL%#9hn36pB]YAG!3]7:aM!t.g"R-F>bd%%(Hpg_?Eo9k7Gm&D7=[X]fpAu90#T6d./!8"Q^d+0QW%+dh)=rZM*4^sUdFJ/A4hJA`J_l(H5ej9u_/X=JIn[\9CC]?:Xguq8kAsY>>el7Gk8^Z>9N5"FZq0UT?-'P,@_q`'IFeJfL]X"HDKsFb)qSPuRS%Z&".%K4dKS6aW<*VA?sHhl4I?(aDN9s-&fQqER7lW]+=a't(:=>((SWrfjHD8W6;pP9Ld)3@^n%EXdOJ<+.qrAUa'ASQR_73EPklV9#:^N,!8h'rJOIgdi!ZSt#]ki;^0mc9ACq&g/jr^CobVE.p*I*hEg?/72,j@^_<&7>)N6+oMQD*8;i-*m\D64KnSBX^"8Mq""6?q8N3(5Z"J8$52M?:k1=li6YeKR]/iuDP@9JN-48s-+V:K#2[T^p:==.*f-24[i=QFh&YkhDTG(=V9/[@"q9U/UVQrSJ7;hkK.VR0g9Mgd+7,6F`RVKQ!+5d-6SjOdpRQX*]"?/[PA@UCh'=RZqrg&+0\]bPp16\qo-haPiXV1#rD1iD&FNFCu)Ajlb2EK'(hjSH"M-GFaBTE[#8G1lY@e<Cs)K>Ngt[=uD4r`@*d\,3Rk>?9Ih\FUU('g$WbkI)H@j:$;b1SY/p[Sj2q]&gFtn5.7D@g-t7m8[L3Y+'g<N.ItoL:DoJ`'*1Kp7pPFK>ZVURc)gP(uJ%WnQl&og7QAE7DL%;VSh0I<b1L9aT8ogi4,(p16pT":82cf?,&duV*-("pnM.skcg,Zh5\\V58r?X=PO563O\S&bR7Or?E"93bq;lH\,\(*?Jt/7!$:[q][bG"n:0q`Vqu2@ZO3\rkD_BT2%,`UH(TfRp/h^=8\"#7940]u>as[d#D^;?(u'nTJeHBF>_dCcJ9E)E?'sIo?20RA_E)L+@kTg#7aaB-`CTI)(;l^o9Z+8Nl\7#R0?_>?Y.2]fYiG0;A:X?1%(;Pp%Psaop!.Bh2M0BpE,YH_L@j;$Z8[1L8e[_YSm'VUpV54o`P:iMU\X~>
+endstream
 endobj
 12 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1310
+/Author (Anselmo Xavier de Oliveira)
+/CreationDate (D\07220260712202719\05505\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220260712202719\05505\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (Curr\355culo Anselmo Xavier de Oliveira)
+/Trapped /False
 >>
-stream
-Gau`R9lo;R&A@7.oT<rEN[=K'kJe'GMCl+Fm*&_EBT*#HfG9V:b[c5%[_t[02H*%!Cf+/`Z/tDOpKk=tJ;YLYs(;MNk7k(:#nRI.,7r2k+<<b<?9DSVbt:3B>fm*T@G#X'kRr7R+$5/P?3Cb7bbt6\..Moqo\op>P$Jh-Bn7/c2M5r-G:(f/T5cne+MNJt3(a#A%l)9hPOUKCSMA8V_t!*a'%4N<rPP;=a3R834F`-"Z]W%6#p$V1L21/L#PBMG9%L6!hYKub;n`dKL%#9hn36pB]YAG!3]7:aM!t.g"R-F>bd%%(Hpg_?Eo9k7Gm&D7=[X]fpAu90#T6d./!8"Q^d+0QW%+dh)=rZM*4^sUdFJ/A4hJA`J_l(H5ej9u_/X=JIn[\9CC]?:Xguq8kAsY>>el7Gk8^Z>9N5"FZq0UT?-'P,@_q`'IFeJfL]X"HDKsFb)qSPuRS%Z&".%K4dKS6aW<*VA?sHhl4I?(aDN9s-&fQqER7lW]+=a't(:=>((SWrfjHD8W6;pP9Ld)3@^n%EXdOJ<+.qrAUa'ASQR_73EPklV9#:^N,!8h'rJOIgdi!ZSt#]ki;^0mc9ACq&g/jr^CobVE.p*I*hEg?/72,j@^_<&7>)N6+oMQD*8;i-*m\D64KnSBX^"8Mq""6?q8N3(5Z"J8$52M?:k1=li6YeKR]/iuDP@9JN-48s-+V:K#2[T^p:==.*f-24[i=QFh&YkhDTG(=V9/[@"q9U/UVQrSJ7;hkK.VR0g9Mgd+7,6F`RVKQ!+5d-6SjOdpRQX*]"?/[PA@UCh'=RZqrg&+0\]bPp16\qo-haPiXV1#rD1iD&FNFCu)Ajlb2EK'(hjSH"M-GFaBTE[#8G1lY@e<Cs)K>Ngt[=uD4r`@*d\,3Rk>?9Ih\FUU('g$WbkI)H@j:$;b1SY/p[Sj2q]&gFtn5.7D@g-t7m8[L3Y+'g<N.ItoL:DoJ`'*1Kp7pPFK>ZVURc)gP(uJ%WnQl&og7QAE7DL%;VSh0I<b1L9aT8ogi4,(p16pT":82cf?,&duV*-("pnM.skcg,Zh5\\V58r?X=PO563O\S&bR7Or?E"93bq;lH\,\(*?Jt/7!$:[q][bG"n:0q`Vqu2@ZO3\rkD_BT2%,`UH(TfRp/h^=8\"#7940]u>as[d#D^;?(u'nTJeHBF>_dCcJ9E)E?'sIo?20RA_E)L+@kTg#7aaB-`CTI)(;l^o9Z+8Nl\7#R0?_>?Y.2]fYiG0;A:X?1%(;Pp%Psaop!.Bh2M0BpE,YH_L@j;$Z8[1L8e[_YSm'VUpV54o`P:iMU\X~>endstream
 endobj
 xref
 0 13
 0000000000 65535 f 
-0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000331 00000 n 
-0000000520 00000 n 
-0000000603 00000 n 
-0000000826 00000 n 
-0000001031 00000 n 
-0000001100 00000 n 
-0000001419 00000 n 
-0000001485 00000 n 
-0000004047 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000149 00000 n 
+0000000366 00000 n 
+0000000559 00000 n 
+0000007676 00000 n 
+0000007727 00000 n 
+0000007834 00000 n 
+0000007946 00000 n 
+0000008029 00000 n 
+0000008230 00000 n 
+0000009633 00000 n 
 trailer
 <<
-/ID 
-[<ad0c01a8a20fae119196312421821677><ad0c01a8a20fae119196312421821677>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 9 0 R
-/Root 8 0 R
 /Size 13
+/Root 1 0 R
+/Info 12 0 R
+/ID [ <ad0c01a8a20fae119196312421821677> <ad0c01a8a20fae119196312421821677> ]
 >>
 startxref
-5449
+9989
 %%EOF

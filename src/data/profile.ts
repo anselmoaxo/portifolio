@@ -5,7 +5,7 @@ type L = Record<Lang, string>;
 export const contact = {
   name: 'Anselmo Xavier',
   fullName: 'Anselmo Xavier de Oliveira',
-  email: 'anselmo.cstecnologia@gmail.com',
+  email: 'anselmotech2025@gmail.com',
   phone: '(11) 91579-6142',
   phoneE164: '+5511915796142',
   whatsapp: 'https://api.whatsapp.com/send?phone=5511915796142',
@@ -105,8 +105,15 @@ export const erps: { name: string; detail: L }[] = [
       es: 'Construido con el dueño de CSTecnologia, de la concepción a la operación',
     },
   },
-  // TODO(Anselmo): adicionar outros ERPs em que tem experiência real,
-  // ex.: { name: 'TOTVS Protheus', detail: { pt: '...', en: '...', es: '...' } },
+  {
+    name: 'Linx',
+    detail: {
+      pt: 'ERP de mercado da Linx',
+      en: 'Linx commercial ERP',
+      es: 'ERP comercial de Linx',
+    },
+  },
+  // TODO(Anselmo): adicionar outros ERPs em que tem experiência real.
 ];
 
 /** Serviços oferecidos, todos baseados na experiência descrita acima. */
