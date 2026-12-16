@@ -22,57 +22,52 @@ const xs = nodes.map((_, i) => i * (W + GAP));
 const cy = Y + 34;
 const flowPath = `M${W / 2} ${cy} H${xs[4] + W / 2}`;
 ---
-<section class="relative overflow-hidden border-b border-line" aria-labelledby="hero-titulo">
+<section class="relative overflow-hidden" aria-labelledby="hero-titulo">
   <div class="mx-auto max-w-6xl px-4 pt-14 sm:px-6 sm:pt-20">
-    <p class="flex items-center gap-2.5 text-[0.95rem] text-muted">
-      <span class="inline-block size-2 rounded-full bg-accent" aria-hidden="true"></span>
-      {t('hero.where')}
-    </p>
+    <p class="text-[0.95rem] text-muted">{t('hero.where')}</p>
 
-    <h1 id="hero-titulo" class="display mt-6 text-[clamp(3.5rem,12.5vw,10rem)] text-ink">
+    <h1 id="hero-titulo" class="display mt-5 text-[clamp(4rem,15vw,12rem)] text-ink">
       Anselmo Xavier
     </h1>
 
     <div class="mt-8 grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
       <div class="max-w-2xl">
-        <p class="text-[clamp(1.35rem,2.4vw,1.75rem)] leading-snug font-medium text-ink">{t('hero.statement')}</p>
+        <p class="text-[clamp(1.3rem,2.3vw,1.65rem)] leading-snug font-medium text-ink">{t('hero.statement')}</p>
         <p class="mt-3 text-muted">{t('hero.role')}</p>
       </div>
       <div class="flex flex-wrap gap-3">
-        <a href="#contato" class="rounded-full bg-accent px-6 py-3 font-semibold text-accent-ink transition-transform hover:-translate-y-0.5">{t('hero.cta.projects')}</a>
-        <a href={withBase(contact.cv)} download class="rounded-full border border-ink/20 bg-surface px-6 py-3 font-semibold text-ink transition-colors hover:border-ink/50">{t('hero.cta.cv')}</a>
+        <a href="#contato" class="btn btn-primary">{t('hero.cta.projects')}</a>
+        <a href={withBase(contact.cv)} download class="btn btn-ghost">{t('hero.cta.cv')}</a>
       </div>
     </div>
   </div>
 
-  <!-- Trajetória como pipeline -->
-  <figure class="canvas mt-16 border-t border-line">
-    <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-12">
-      <figcaption class="text-sm font-medium text-muted">{t('pipe.title')}</figcaption>
+  <!-- O fluxo do ERP impresso numa folha de formulário contínuo -->
+  <figure class="mx-auto mt-16 max-w-6xl px-4 sm:px-6">
+    <div class="sheet py-9 sm:py-[2.25rem]">
+      <figcaption class="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 px-1 text-[0.95rem] leading-9">
+        <span class="font-semibold text-ink">{t('pipe.title')}</span>
+      </figcaption>
 
       <!-- Desktop: diagrama SVG -->
-      <svg viewBox="0 0 1000 210" class="mt-6 hidden w-full lg:block" role="img" aria-label={nodes.map((n) => n.name).join(', ')}>
+      <svg viewBox="0 0 1000 210" class="mt-9 hidden w-full lg:block" role="img" aria-label={nodes.map((n) => n.name).join(', ')}>
         {xs.slice(0, -1).map((x) => (
           <line class="pipe-edge" x1={x + W} y1={cy} x2={x + W + GAP} y2={cy} />
         ))}
         <path class="pipe-flow" d={flowPath} pathLength="1000" />
-        <circle class="pipe-packet" r="5">
-          <animateMotion dur="2.6s" begin="1.9s" fill="freeze" path={flowPath} keyTimes="0;1" keySplines=".5 0 .3 1" calcMode="spline" />
-          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.94;1" dur="2.6s" begin="1.9s" fill="freeze" />
-        </circle>
 
         {nodes.map((n, i) => (
           <g transform={`translate(${xs[i]} ${Y})`}>
-            <rect width={W} height={H} rx="14" class="fill-surface stroke-line" stroke-width="1.5" />
-            <circle cx="20" cy="34" r="5" class:list={[i < OPS ? 'fill-ink' : 'fill-accent']} />
-            <text x="34" y="40" class="fill-ink" style="font-size:19px;font-weight:700;font-stretch:85%">{n.name}</text>
+            <rect width={W} height={H} rx="2" class:list={['fill-surface', i < OPS ? 'stroke-ink/50' : 'stroke-accent']} stroke-width="1.25" />
+            <rect width={W} height="4" class:list={[i < OPS ? 'fill-ink' : 'fill-accent']} />
+            <text x="16" y="40" class="fill-ink" style="font-size:20px;font-weight:700;font-stretch:75%">{n.name}</text>
             {n.bars ? (
               <>
                 <foreignObject x="16" y="52" width={W - 28} height="24">
                   <p style="font-size:13px;line-height:1.35;margin:0" class="text-muted">{n.desc}</p>
                 </foreignObject>
                 <g transform="translate(16 80)" aria-hidden="true">
-                  {[10, 16, 13, 22, 26].map((h, b) => <rect x={b * 14} y={26 - h} width="9" height={h} rx="2" class="fill-accent" opacity={0.45 + b * 0.13} />)}
+                  {[10, 16, 13, 22, 26].map((h, b) => <rect x={b * 14} y={26 - h} width="9" height={h} class="fill-accent" opacity={0.45 + b * 0.13} />)}
                 </g>
               </>
             ) : (
@@ -83,27 +78,25 @@ const flowPath = `M${W / 2} ${cy} H${xs[4] + W / 2}`;
           </g>
         ))}
 
-        <!-- Chaves agrupando base e foco atual -->
-        <path d={`M2 ${Y + H + 22} v10 H${xs[OPS - 1] + W - 2} v-10`} class="stroke-ink/40" fill="none" stroke-width="1.5" />
+        <!-- Chaves agrupando operação e decisão -->
+        <path d={`M2 ${Y + H + 22} v10 H${xs[OPS - 1] + W - 2} v-10`} class="stroke-ink/50" fill="none" stroke-width="1.25" />
         <text x={(xs[OPS - 1] + W) / 2} y={Y + H + 56} text-anchor="middle" class="fill-ink" style="font-size:14px;font-weight:600">{t('pipe.base')}</text>
-        <path d={`M${xs[OPS] + 2} ${Y + H + 22} v10 H${xs[4] + W - 2} v-10`} class="stroke-accent" fill="none" stroke-width="1.5" />
+        <path d={`M${xs[OPS] + 2} ${Y + H + 22} v10 H${xs[4] + W - 2} v-10`} class="stroke-accent" fill="none" stroke-width="1.25" />
         <text x={(xs[OPS] + xs[4] + W) / 2} y={Y + H + 56} text-anchor="middle" class="fill-accent" style="font-size:14px;font-weight:600">{t('pipe.now')}</text>
       </svg>
 
-      <!-- Mobile/tablet: lista vertical com o mesmo conteúdo -->
-      <ol class="mt-6 lg:hidden">
+      <!-- Mobile/tablet: a mesma sequência, uma linha por etapa -->
+      <ol class="mt-9 lg:hidden">
         {nodes.map((n, i) => (
-          <li class="relative flex gap-4 pb-5 last:pb-0">
-            {i < nodes.length - 1 && <span class="absolute left-[7px] top-5 bottom-0 w-0.5 bg-line" aria-hidden="true"></span>}
-            <span class:list={['relative mt-1.5 size-4 shrink-0 rounded-full border-4 border-paper', i < OPS ? 'bg-ink' : 'bg-accent']} aria-hidden="true"></span>
-            <div class="min-w-0 flex-1 rounded-xl border border-line bg-surface px-4 py-3">
-              <p class="heading text-lg text-ink">{n.name}</p>
-              <p class="text-sm text-muted">{n.desc}</p>
-              {i === OPS - 1 && <p class="mt-2 text-sm font-semibold text-ink">{t('pipe.base')}</p>}
-              {i === 4 && <p class="mt-2 text-sm font-semibold text-accent">{t('pipe.now')}</p>}
-            </div>
+          <li class="flex items-baseline gap-4 py-[0.4rem]">
+            <span class:list={['heading w-28 shrink-0 text-lg', i < OPS ? 'text-ink' : 'text-accent']}>{n.name}</span>
+            <span class="text-sm text-muted">{n.desc}</span>
           </li>
         ))}
+        <li class="mt-4 flex flex-wrap gap-x-6 gap-y-1 text-sm font-semibold">
+          <span class="text-ink">{t('pipe.base')}: {nodes.slice(0, OPS).map((n) => n.name).join(', ')}</span>
+          <span class="text-accent">{t('pipe.now')}: {nodes[4].name}</span>
+        </li>
       </ol>
     </div>
   </figure>

@@ -54,8 +54,8 @@ const person = {
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={htmlLang[lang].replace('-', '_')} />
     <meta name="twitter:card" content="summary" />
-    <meta name="theme-color" content="#eef1f5" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0b1320" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f4f6f1" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#131b17" media="(prefers-color-scheme: dark)" />
 
     <script type="application/ld+json" set:html={JSON.stringify(person)} />
 
@@ -71,7 +71,7 @@ const person = {
     </script>
   </head>
   <body class="min-h-dvh">
-    <a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-ink focus:px-3 focus:py-2 focus:text-paper">
+    <a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-sm focus:bg-ink focus:px-3 focus:py-2 focus:text-paper">
       {t('skip')}
     </a>
     <Header lang={lang} alternates={alternates} />

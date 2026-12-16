@@ -25,7 +25,7 @@ const d = project.data;
         {d.flow.map((step, i) => (
           <li class="flex items-center">
             {i > 0 && <span class="mx-1.5 h-0.5 w-4 bg-accent/60" aria-hidden="true"></span>}
-            <span class:list={['rounded-md px-2 py-0.5 font-medium', i === d.flow.length - 1 ? 'bg-accent text-accent-ink' : 'bg-accent-soft text-ink']}>{step}</span>
+            <span class:list={['rounded-sm px-2 py-0.5 font-medium', i === d.flow.length - 1 ? 'bg-accent text-accent-ink' : 'bg-accent-soft text-ink']}>{step}</span>
           </li>
         ))}
       </ol>
@@ -33,16 +33,16 @@ const d = project.data;
       <p class="mt-5 text-lg leading-relaxed text-muted">{d.summary.pt}</p>
 
       <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
-        <a href={d.github} class="rounded-full bg-accent px-6 py-3 font-semibold text-accent-ink hover:-translate-y-0.5 transition-transform" rel="noopener noreferrer" target="_blank">{t('project.github')}</a>
+        <a href={d.github} class="btn btn-primary" rel="noopener noreferrer" target="_blank">{t('project.github')}</a>
         <ul class="flex flex-wrap gap-2" aria-label={t('project.stack')}>
-          {d.stack.map((s) => <li class="rounded-full border border-ink/20 px-3 py-1 text-sm font-medium text-ink">{s}</li>)}
+          {d.stack.map((s) => <li class="rounded-sm border border-ink/25 px-2.5 py-0.5 text-sm font-medium text-ink">{s}</li>)}
         </ul>
       </div>
 
       {d.metrics.length > 0 && (
-        <dl class="mt-12 grid grid-cols-3 gap-3">
+        <dl class="mt-12 grid grid-cols-3 divide-x divide-line border-y border-line">
           {d.metrics.map((m) => (
-            <div class="flex flex-col rounded-2xl border border-line bg-surface p-4 sm:p-5">
+            <div class="flex flex-col px-4 py-5 first:pl-0 sm:px-6">
               <dd class="heading text-2xl text-accent sm:text-4xl">{m.value}</dd>
               <dt class="mt-1 text-xs text-muted sm:text-sm">{m.label}</dt>
             </div>

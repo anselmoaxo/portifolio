@@ -1,11 +1,11 @@
 @import "tailwindcss";
-@import "@fontsource-variable/bricolage-grotesque/standard.css";
+@import "@fontsource-variable/archivo/wdth.css";
 @import "@fontsource/jetbrains-mono/400.css";
 
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
 @theme {
-  --font-sans: "Bricolage Grotesque Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Archivo Variable", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 
   --color-paper: var(--paper);
@@ -14,47 +14,40 @@
   --color-muted: var(--muted);
   --color-faint: var(--faint);
   --color-line: var(--line);
+  --color-band: var(--band);
   --color-accent: var(--accent);
   --color-accent-ink: var(--accent-ink);
   --color-accent-soft: var(--accent-soft);
-  --color-bronze: var(--bronze);
-  --color-silver: var(--silver);
-  --color-gold: var(--gold);
 }
 
-/* Paleta "schema": névoa fria, tinta azul-marinho, cobalto para o fluxo de dados
-   e bronze/prata/ouro só para as camadas da arquitetura medalhão. */
+/* Paleta "formulário contínuo": o papel zebrado verde das impressoras
+   matriciais em que os relatórios de ERP saíram por décadas.
+   Papel frio levemente esverdeado, tinta grafite e o verde da faixa como cor de ação. */
 :root {
-  --paper: #eef1f5;
-  --surface: #ffffff;
-  --ink: #0e1a2b;
-  --muted: #4d5a6c;
-  --faint: #7a8698;
-  --line: #d3dae4;
-  --accent: #2f5bff;
-  --accent-ink: #ffffff;
-  --accent-soft: #e1e8ff;
-  --bronze: #b5733a;
-  --silver: #8792a3;
-  --gold: #c29a12;
-  --grid: rgb(14 26 43 / 0.07);
+  --paper: #f4f6f1;
+  --surface: #fbfcf9;
+  --ink: #1c2620;
+  --muted: #4f5c54;
+  --faint: #76837a;
+  --line: #d3dbd0;
+  --band: #e2ecdc;
+  --accent: #1f6b4a;
+  --accent-ink: #f4f6f1;
+  --accent-soft: #dcebe0;
   color-scheme: light;
 }
 
 :root[data-theme="dark"] {
-  --paper: #0b1320;
-  --surface: #111c2d;
-  --ink: #e6ecf5;
-  --muted: #a3afc2;
-  --faint: #6f7d92;
-  --line: #233148;
-  --accent: #7b9bff;
-  --accent-ink: #0b1320;
-  --accent-soft: #1a2a4d;
-  --bronze: #d99559;
-  --silver: #a9b4c4;
-  --gold: #e3bd3d;
-  --grid: rgb(230 236 245 / 0.06);
+  --paper: #131b17;
+  --surface: #18221d;
+  --ink: #e2e8e1;
+  --muted: #a1aea5;
+  --faint: #748279;
+  --line: #2b3a31;
+  --band: #1c2a22;
+  --accent: #82c7a2;
+  --accent-ink: #131b17;
+  --accent-soft: #213a2d;
   color-scheme: dark;
 }
 
@@ -74,6 +67,7 @@ body {
   font-family: var(--font-sans);
   font-size: 1.0625rem;
   line-height: 1.6;
+  font-variant-numeric: tabular-nums;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -85,48 +79,88 @@ a { text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
-  border-radius: 4px;
+  border-radius: 2px;
 }
 
-/* Títulos: Bricolage condensada e pesada, parte ativa do desenho */
+/* Títulos: Archivo bem estreita e pesada, como o cabeçalho de um relatório impresso */
 .display {
-  font-stretch: 75%;
-  font-weight: 750;
-  letter-spacing: -0.02em;
-  line-height: 0.92;
+  font-stretch: 62%;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 0.9;
 }
 .heading {
-  font-stretch: 85%;
+  font-stretch: 75%;
   font-weight: 700;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.005em;
   line-height: 1.05;
 }
 
-/* Grade de pontos do canvas do diagrama (como uma ferramenta de ERD) */
-.canvas {
-  background-image: radial-gradient(var(--grid) 1px, transparent 1px);
-  background-size: 18px 18px;
+/* Botões: retângulos de canto baixo, sem efeito de elevação */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 3px;
+  padding: 0.7rem 1.25rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.btn-primary { background: var(--accent); color: var(--accent-ink); }
+.btn-primary:hover { background: color-mix(in oklab, var(--accent) 86%, var(--ink)); }
+.btn-ghost { border: 1px solid color-mix(in oklab, var(--ink) 30%, transparent); color: var(--ink); }
+.btn-ghost:hover { border-color: var(--ink); }
+
+/* ---------- Folha de formulário contínuo (hero) ----------
+   Faixas verdes alternadas e furos de tração nas margens. */
+.sheet {
+  --hole: 9px;
+  --strip: 30px;
+  position: relative;
+  background-color: var(--surface);
+  background-image: repeating-linear-gradient(
+    to bottom,
+    var(--band) 0 2.25rem,
+    transparent 2.25rem 4.5rem
+  );
+  padding-inline: calc(var(--strip) + 0.75rem);
+  box-shadow: 0 0 0 1px var(--line);
+}
+.sheet::before,
+.sheet::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: var(--strip);
+  background-color: var(--surface);
+  background-image: radial-gradient(circle at center, var(--paper) calc(var(--hole) / 2), color-mix(in oklab, var(--ink) 28%, transparent) calc(var(--hole) / 2 + 0.5px), transparent calc(var(--hole) / 2 + 1.5px));
+  background-size: var(--strip) 0.5in;
+  background-position: center 0.25in;
+}
+.sheet::before { left: 0; border-right: 1px dashed var(--line); }
+.sheet::after { right: 0; border-left: 1px dashed var(--line); }
+@media (max-width: 640px) {
+  .sheet { --strip: 20px; --hole: 7px; }
 }
 
-/* ---------- Diagrama do pipeline (hero) ---------- */
+/* ---------- Diagrama do fluxo (hero) ---------- */
 .pipe-edge {
   stroke: var(--line);
-  stroke-width: 3;
+  stroke-width: 2;
   fill: none;
 }
 .pipe-flow {
   stroke: var(--accent);
-  stroke-width: 3;
+  stroke-width: 2.5;
   fill: none;
   stroke-dasharray: 1000;
   stroke-dashoffset: 1000;
   animation: pipe-draw 1.6s cubic-bezier(.6, 0, .2, 1) 0.3s forwards;
 }
-.pipe-packet { fill: var(--accent); opacity: 0; }
 @keyframes pipe-draw { to { stroke-dashoffset: 0; } }
 @media (prefers-reduced-motion: reduce) {
   .pipe-flow { animation: none; stroke-dashoffset: 0; }
-  .pipe-packet { display: none; }
 }
 
 /* ---------- Texto longo dos estudos de caso (markdown) ---------- */
@@ -135,7 +169,7 @@ a { text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
 .prose-case h2 {
   color: var(--ink);
   font-size: 1.75rem;
-  font-stretch: 85%;
+  font-stretch: 75%;
   font-weight: 700;
   letter-spacing: -0.015em;
   line-height: 1.1;
@@ -154,7 +188,7 @@ a { text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
   background: var(--accent-soft);
   color: var(--ink);
   padding: 0.1em 0.35em;
-  border-radius: 4px;
+  border-radius: 2px;
 }
 .prose-case pre {
   font-family: var(--font-mono);
@@ -162,7 +196,7 @@ a { text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
   line-height: 1.6;
   padding: 1.1rem 1.25rem;
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 3px;
   overflow-x: auto;
   max-width: none;
 }
