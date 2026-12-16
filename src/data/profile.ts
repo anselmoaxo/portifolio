@@ -105,8 +105,15 @@ export const erps: { name: string; detail: L }[] = [
       es: 'Construido con el dueño de CSTecnologia, de la concepción a la operación',
     },
   },
-  // TODO(Anselmo): adicionar outros ERPs em que tem experiência real,
-  // ex.: { name: 'TOTVS Protheus', detail: { pt: '...', en: '...', es: '...' } },
+  {
+    name: 'Linx',
+    detail: {
+      pt: 'ERP de mercado da Linx',
+      en: 'Linx commercial ERP',
+      es: 'ERP comercial de Linx',
+    },
+  },
+  // TODO(Anselmo): adicionar outros ERPs em que tem experiência real.
 ];
 
 /** Serviços oferecidos, todos baseados na experiência descrita acima. */
