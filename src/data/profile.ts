@@ -5,7 +5,7 @@ type L = Record<Lang, string>;
 export const contact = {
   name: 'Anselmo Xavier',
   fullName: 'Anselmo Xavier de Oliveira',
-  email: 'anselmo.cstecnologia@gmail.com',
+  email: 'anselmotech2025@gmail.com',
   phone: '(11) 91579-6142',
   phoneE164: '+5511915796142',
   whatsapp: 'https://api.whatsapp.com/send?phone=5511915796142',
