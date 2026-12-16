@@ -6,14 +6,15 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = useTranslations(lang);
 
-// Cada nó é uma etapa real da carreira: a base (ERP, PostgreSQL) alimenta o foco atual.
+// Fluxo de negócio dentro do ERP: a operação (pedido > financeiro) alimenta os indicadores.
 const nodes = [
-  { name: 'ERP', desc: t('pipe.erp') },
-  { name: 'PostgreSQL', desc: t('pipe.pg') },
-  { name: 'Airflow', desc: t('pipe.airflow') },
-  { name: 'dbt', desc: t('pipe.dbt'), layers: true },
-  { name: t('pipe.bi.name'), desc: t('pipe.bi') },
+  { name: t('pipe.order'), desc: t('pipe.order.desc') },
+  { name: t('pipe.stock'), desc: t('pipe.stock.desc') },
+  { name: t('pipe.invoice'), desc: t('pipe.invoice.desc') },
+  { name: t('pipe.finance'), desc: t('pipe.finance.desc') },
+  { name: t('pipe.bi.name'), desc: t('pipe.bi'), bars: true },
 ];
+const OPS = 4; // nós que fazem parte da operação no ERP
 
 // Geometria do SVG (viewBox 1000 x 210)
 const W = 176, GAP = 30, Y = 24, H = 112;
@@ -38,7 +39,7 @@ const flowPath = `M${W / 2} ${cy} H${xs[4] + W / 2}`;
         <p class="mt-3 text-muted">{t('hero.role')}</p>
       </div>
       <div class="flex flex-wrap gap-3">
-        <a href="#projetos" class="rounded-full bg-accent px-6 py-3 font-semibold text-accent-ink transition-transform hover:-translate-y-0.5">{t('hero.cta.projects')}</a>
+        <a href="#contato" class="rounded-full bg-accent px-6 py-3 font-semibold text-accent-ink transition-transform hover:-translate-y-0.5">{t('hero.cta.projects')}</a>
         <a href={withBase(contact.cv)} download class="rounded-full border border-ink/20 bg-surface px-6 py-3 font-semibold text-ink transition-colors hover:border-ink/50">{t('hero.cta.cv')}</a>
       </div>
     </div>
@@ -63,14 +64,17 @@ const flowPath = `M${W / 2} ${cy} H${xs[4] + W / 2}`;
         {nodes.map((n, i) => (
           <g transform={`translate(${xs[i]} ${Y})`}>
             <rect width={W} height={H} rx="14" class="fill-surface stroke-line" stroke-width="1.5" />
-            <circle cx="20" cy="34" r="5" class:list={[i < 2 ? 'fill-ink' : 'fill-accent']} />
+            <circle cx="20" cy="34" r="5" class:list={[i < OPS ? 'fill-ink' : 'fill-accent']} />
             <text x="34" y="40" class="fill-ink" style="font-size:19px;font-weight:700;font-stretch:85%">{n.name}</text>
-            {n.layers ? (
-              <g transform="translate(16 62)">
-                <rect width="44" height="22" rx="6" class="fill-bronze" /><text x="22" y="15" text-anchor="middle" style="font-size:11px;font-weight:600" fill="#fff">bronze</text>
-                <rect x="50" width="44" height="22" rx="6" class="fill-silver" /><text x="72" y="15" text-anchor="middle" style="font-size:11px;font-weight:600" fill="#fff">silver</text>
-                <rect x="100" width="44" height="22" rx="6" class="fill-gold" /><text x="122" y="15" text-anchor="middle" style="font-size:11px;font-weight:600" fill="#fff">gold</text>
-              </g>
+            {n.bars ? (
+              <>
+                <foreignObject x="16" y="52" width={W - 28} height="24">
+                  <p style="font-size:13px;line-height:1.35;margin:0" class="text-muted">{n.desc}</p>
+                </foreignObject>
+                <g transform="translate(16 80)" aria-hidden="true">
+                  {[10, 16, 13, 22, 26].map((h, b) => <rect x={b * 14} y={26 - h} width="9" height={h} rx="2" class="fill-accent" opacity={0.45 + b * 0.13} />)}
+                </g>
+              </>
             ) : (
               <foreignObject x="16" y="58" width={W - 28} height="46">
                 <p style="font-size:13px;line-height:1.35;margin:0" class="text-muted">{n.desc}</p>
@@ -80,10 +84,10 @@ const flowPath = `M${W / 2} ${cy} H${xs[4] + W / 2}`;
         ))}
 
         <!-- Chaves agrupando base e foco atual -->
-        <path d={`M2 ${Y + H + 22} v10 H${xs[1] + W - 2} v-10`} class="stroke-ink/40" fill="none" stroke-width="1.5" />
-        <text x={(xs[1] + W) / 2} y={Y + H + 56} text-anchor="middle" class="fill-ink" style="font-size:14px;font-weight:600">{t('pipe.base')}</text>
-        <path d={`M${xs[2] + 2} ${Y + H + 22} v10 H${xs[4] + W - 2} v-10`} class="stroke-accent" fill="none" stroke-width="1.5" />
-        <text x={(xs[2] + xs[4] + W) / 2} y={Y + H + 56} text-anchor="middle" class="fill-accent" style="font-size:14px;font-weight:600">{t('pipe.now')}</text>
+        <path d={`M2 ${Y + H + 22} v10 H${xs[OPS - 1] + W - 2} v-10`} class="stroke-ink/40" fill="none" stroke-width="1.5" />
+        <text x={(xs[OPS - 1] + W) / 2} y={Y + H + 56} text-anchor="middle" class="fill-ink" style="font-size:14px;font-weight:600">{t('pipe.base')}</text>
+        <path d={`M${xs[OPS] + 2} ${Y + H + 22} v10 H${xs[4] + W - 2} v-10`} class="stroke-accent" fill="none" stroke-width="1.5" />
+        <text x={(xs[OPS] + xs[4] + W) / 2} y={Y + H + 56} text-anchor="middle" class="fill-accent" style="font-size:14px;font-weight:600">{t('pipe.now')}</text>
       </svg>
 
       <!-- Mobile/tablet: lista vertical com o mesmo conteúdo -->
@@ -91,11 +95,11 @@ const flowPath = `M${W / 2} ${cy} H${xs[4] + W / 2}`;
         {nodes.map((n, i) => (
           <li class="relative flex gap-4 pb-5 last:pb-0">
             {i < nodes.length - 1 && <span class="absolute left-[7px] top-5 bottom-0 w-0.5 bg-line" aria-hidden="true"></span>}
-            <span class:list={['relative mt-1.5 size-4 shrink-0 rounded-full border-4 border-paper', i < 2 ? 'bg-ink' : 'bg-accent']} aria-hidden="true"></span>
+            <span class:list={['relative mt-1.5 size-4 shrink-0 rounded-full border-4 border-paper', i < OPS ? 'bg-ink' : 'bg-accent']} aria-hidden="true"></span>
             <div class="min-w-0 flex-1 rounded-xl border border-line bg-surface px-4 py-3">
               <p class="heading text-lg text-ink">{n.name}</p>
               <p class="text-sm text-muted">{n.desc}</p>
-              {i === 1 && <p class="mt-2 text-sm font-semibold text-ink">{t('pipe.base')}</p>}
+              {i === OPS - 1 && <p class="mt-2 text-sm font-semibold text-ink">{t('pipe.base')}</p>}
               {i === 4 && <p class="mt-2 text-sm font-semibold text-accent">{t('pipe.now')}</p>}
             </div>
           </li>
